@@ -1,0 +1,314 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.30729</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{5F21623D-9AA5-4FD0-9297-12105A3D1AEF}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Trancity</RootNamespace>
+    <AssemblyName>Trancity</AssemblyName>
+    <TargetFrameworkVersion>v2.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <StartupObject>Trancity.MainForm</StartupObject>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <SourceAnalysisOverrideSettingsFile>C:\Documents and Settings\Andrey\Application Data\ICSharpCode/SharpDevelop3.0\Settings.SourceAnalysis</SourceAnalysisOverrideSettingsFile>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>3.5</OldToolsVersion>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+    <ApplicationIcon>bin\Debug\favicon_backup2.ico</ApplicationIcon>
+    <NoWin32Manifest>False</NoWin32Manifest>
+    <AllowUnsafeBlocks>False</AllowUnsafeBlocks>
+    <NoStdLib>False</NoStdLib>
+    <TreatWarningsAsErrors>False</TreatWarningsAsErrors>
+    <IntermediateOutputPath>obj\$(Configuration)\</IntermediateOutputPath>
+    <RunPostBuildEvent>OnBuildSuccess</RunPostBuildEvent>
+    <SignAssembly>False</SignAssembly>
+    <DelaySign>False</DelaySign>
+    <RunCodeAnalysis>False</RunCodeAnalysis>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>Full</DebugType>
+    <Optimize>False</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <UseVSHostingProcess>true</UseVSHostingProcess>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>PdbOnly</DebugType>
+    <Optimize>False</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <StartAction>Project</StartAction>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+    <BaseIntermediateOutputPath>obj\</BaseIntermediateOutputPath>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Platform)' == 'AnyCPU' ">
+    <BaseAddress>4194304</BaseAddress>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <RegisterForComInterop>False</RegisterForComInterop>
+    <GenerateSerializationAssemblies>Auto</GenerateSerializationAssemblies>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+    <BaseIntermediateOutputPath>obj\</BaseIntermediateOutputPath>
+    <StartAction>Project</StartAction>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.VisualC" />
+    <Reference Include="SlimDX" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Common\ITest.cs" />
+    <Compile Include="Common\StreamWork.cs" />
+    <Compile Include="Common\Thread_test.cs" />
+    <Compile Include="Common\UI\Controls.cs" />
+    <Compile Include="Common\UI\MyGUI.cs" />
+    <Compile Include="Common\UI\TestTexture.cs" />
+    <Compile Include="Common\NumericBox.cs" />
+    <Compile Include="GroundPart.cs" />
+    <Compile Include="Logging.cs" />
+    <Compile Include="MyCamera.cs" />
+    <Compile Include="ObjectLoader.cs" />
+    <Compile Include="ObjectModel.cs" />
+    <Compile Include="SkyBox.cs" />
+    <Compile Include="SoundLoader.cs" />
+    <Compile Include="SimpleTimer.cs" />
+    <Compile Include="Common\charbuffer.cs" />
+    <Compile Include="Common\charbuffer_big.cs" />
+    <Compile Include="Common\Control_Key.cs" />
+    <Compile Include="Common\DeviceOptionsDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Common\FilteredJoystickState.cs" />
+    <Compile Include="Common\FilteredKeyboardState.cs" />
+    <Compile Include="Common\IMatrixObject.cs" />
+    <Compile Include="Common\Ini.cs" />
+    <Compile Include="Common\Mesh_Object.cs" />
+    <Compile Include="Common\MyDirect3D.cs" />
+    <Compile Include="Common\MyDirectInput.cs" />
+    <Compile Include="Common\MyDirectPlay.cs" />
+    <Compile Include="Common\MyDirectSound.cs" />
+    <Compile Include="Localization.cs" />
+    <Compile Include="MyList.cs" />
+    <Compile Include="Common\MyRandomList.cs" />
+    <Compile Include="Common\Windows\EnumWindowsProcHandler.cs" />
+    <Compile Include="Common\Windows\GetWindowFlags.cs" />
+    <Compile Include="Common\Windows\Message.cs" />
+    <Compile Include="Common\Windows\MessageBoxFlags.cs" />
+    <Compile Include="Common\Windows\Msg.cs" />
+    <Compile Include="Common\Windows\Point.cs" />
+    <Compile Include="Common\Windows\Rect.cs" />
+    <Compile Include="Common\Windows\ShowWindowFlags.cs" />
+    <Compile Include="Common\Windows\Style.cs" />
+    <Compile Include="Common\Windows\SystemColor.cs" />
+    <Compile Include="Common\Windows\TimerProcHandler.cs" />
+    <Compile Include="Common\Windows\WindowLong.cs" />
+    <Compile Include="Common\Windows\WindowPosFlags.cs" />
+    <Compile Include="Common\Windows\Windows.cs" />
+    <Compile Include="Common\Windows\WndProcHandler.cs" />
+    <Compile Include="Common\Xml.cs" />
+    <Compile Include="ConvertTime.cs" />
+    <Compile Include="Double3DPoint.cs" />
+    <Compile Include="Double_Point.cs" />
+    <Compile Include="Period_Point.cs" />
+    <Compile Include="Bounding_figures.cs" />
+    <Compile Include="SplineLoader.cs" />
+    <Compile Include="SplineModel.cs" />
+    <Compile Include="StopListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="StopListForm.Designer.cs">
+      <DependentUpon>StopListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Stuff.cs" />
+    <Compile Include="Spline.cs" />
+    <Compile Include="Trancity\BaseSignal.cs" />
+    <Compile Include="Trancity\Cheats.cs" />
+    <Compile Include="Trancity\Editor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Trancity\Editor.Designer.cs">
+      <DependentUpon>Editor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Common\DeviceOptionsDialog.resx">
+      <DependentUpon>DeviceOptionsDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StopListForm.resx">
+      <DependentUpon>StopListForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Trancity\ComputeTime_Dialog.resx">
+      <DependentUpon>ComputeTime_Dialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Trancity\Editor.resx">
+      <DependentUpon>Editor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Trancity\Main_Form.resx">
+      <DependentUpon>Main_Form.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Trancity\Options.resx">
+      <DependentUpon>Options.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="UserControlForm.resx">
+      <DependentUpon>UserControlForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="app.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="Trancity\ComputeTime_Dialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IObjectContainer.cs" />
+    <Compile Include="Trancity\Main_Form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Trancity\Options.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Trancity\Options.Designer.cs">
+      <DependentUpon>Options.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Trancity\TimeBox.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Trancity\Vector.cs" />
+    <Compile Include="Trancity\Автобус.cs" />
+    <Compile Include="Trancity\Безрельсовый_Транспорт.cs" />
+    <Compile Include="Trancity\Игрок.cs" />
+    <Compile Include="Trancity\Конечная_станция.cs" />
+    <Compile Include="Trancity\Контактный_провод.cs" />
+    <Compile Include="Trancity\Рельсовый_Транспорт.cs" />
+    <Compile Include="Trancity\Сигнал.cs" />
+    <Compile Include="Trancity\Табличка_Впарк.cs" />
+    <Compile Include="TripStop.cs" />
+    <Compile Include="TypeOfTransport.cs" />
+    <Compile Include="Trancity\Объект_привязки_3D.cs" />
+    <Compile Include="Trancity\Парк.cs" />
+    <Compile Include="Trancity\Пересечка.cs" />
+    <Compile Include="Trancity\Рельс.cs" />
+    <Compile Include="Trancity\Светофор.cs" />
+    <Compile Include="Trancity\Светофорная_система.cs" />
+    <Compile Include="Trancity\Светофорный_сигнал.cs" />
+    <Compile Include="Trancity\Сигналы.cs" />
+    <Compile Include="Trancity\Сигнальная_система.cs" />
+    <Compile Include="Trancity\Указатель_наряда.cs" />
+    <Compile Include="Controlling.cs" />
+    <Compile Include="ControlledObject.cs" />
+    <Compile Include="BaseStop.cs" />
+    <Compile Include="UserControlForm.cs" />
+    <Compile Include="UserControlForm.Designer.cs">
+      <DependentUpon>UserControlForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Двери.cs" />
+    <Compile Include="Road.cs" />
+    <Compile Include="Ground.cs" />
+    <Compile Include="Game.cs" />
+    <Compile Include="Route.cs" />
+    <Compile Include="World.cs" />
+    <Compile Include="Модели.cs" />
+    <Compile Include="Модель_дверей.cs" />
+    <Compile Include="Модель_транспорта.cs" />
+    <Compile Include="Order.cs" />
+    <Compile Include="Object.cs" />
+    <Compile Include="Stop.cs" />
+    <Compile Include="Положение.cs" />
+    <Compile Include="Trip.cs" />
+    <Compile Include="Система_управления.cs" />
+    <Compile Include="Трамвай.cs" />
+    <Compile Include="Транспорт.cs" />
+    <Compile Include="Троллейбус.cs" />
+    <Compile Include="Управление.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.2.0">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 2.0 %28x86%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.0">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.0 %28x86%29</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Readme.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Common\UI" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
